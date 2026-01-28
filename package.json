@@ -1,0 +1,36 @@
+{
+	"name": "companion-module-mixxx",
+	"version": "1.0.0",
+	"description": "Companion module for Mixxx DJ software REST API control",
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/bitfocus/companion-module-mixxx.git"
+	},
+	"main": "main.js",
+	"type": "commonjs",
+	"scripts": {
+		"format": "prettier -w .",
+		"lint": "eslint .",
+		"build": "companion-module-build"
+	},
+	"dependencies": {
+		"@companion-module/base": "~1.14.0"
+	},
+	"devDependencies": {
+		"@companion-module/tools": "^2.2.0",
+		"eslint": "^9.0.0",
+		"prettier": "^3.0.0"
+	},
+	"prettier": {
+		"semi": false,
+		"singleQuote": true,
+		"printWidth": 120,
+		"useTabs": true,
+		"endOfLine": "lf"
+	},
+	"packageManager": "yarn@4.7.0",
+	"engines": {
+		"node": "^22.20"
+	}
+}
